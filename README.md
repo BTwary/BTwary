@@ -1,6 +1,6 @@
 # Hi, I'm Bhasker Twary 👋
 
-**Full-Stack & Systems Engineer | AI / ML & Analytical Intelligence Architect**
+**Vibe-Coder**
 
 I build deterministic intelligence engines, conversation-first platforms, and high-performance web systems.
 

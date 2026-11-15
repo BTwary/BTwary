@@ -8,6 +8,19 @@ I build deterministic intelligence engines, conversation-first platforms, and hi
 
 ## 🚀 Featured Projects
 
+### 🌿 [ECOGENESIS — Planetary Intelligence & Carbon Engine](https://btwary.github.io/ecogenesis/)
+> **An integrated, futuristic AI-powered environmental intelligence and carbon accounting platform. Zero-hallucination physics, Tier 1–3 spatial telemetry, and dynamic 2026 government gazette tracking.**
+
+* 🌐 **Live Platform:** [btwary.github.io/ecogenesis](https://btwary.github.io/ecogenesis/)
+* 📦 **Repository:** [github.com/BTwary/ecogenesis](https://github.com/BTwary/ecogenesis)
+* 🔬 **Core Capabilities:**
+  * **Dual-Core AI Architecture:** Built-in GAIA physics engine (IPCC AR6, BEE, CEA v21.0, CEEW clean cooking) + Gemini 1.5 Flash connector.
+  * **Spatial Footprint Disaggregation:** Tier 1–3 Indian city grid emission factors, 14.2 kg LPG cylinder stoichiometry, and single-use polymer lifecycle analysis.
+  * **Dynamic Gazette Sync:** Real-time synchronization of November 2026 decrees from PIB India, CEA, US Federal Register, and EU Press Corner.
+* 🛠️ **Tech Stack:** React TypeScript Vite Tailwind CSS Lucide GitHub Actions
+
+---
+
 ### ⚖️ [Trothix — Understand Before You Sign](https://trothix-btwarys-projects.vercel.app/)
 > **A deterministic contract understanding platform. Structured legal intelligence through explainable reasoning — not probabilistic guessing.**
 

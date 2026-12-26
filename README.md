@@ -1,71 +1,111 @@
-# Hi, I'm Bhasker Twary 👋
 
-**Vibe-Coder**
+# Hi, I'm Bhaskar Tiwary 👋
 
-I build deterministic intelligence engines, conversation-first platforms, and high-performance web systems.
+### AI-Assisted Full-Stack Developer | Web Applications & Business Interfaces
+
+I build web applications, interactive dashboards, and digital products using modern web technologies and AI-assisted development.
+
+My work focuses on turning ideas into usable products — from frontend interfaces and backend services to data-driven applications and cloud deployment.
+
+I value practical functionality, clear user experiences, and honest engineering.
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🌿 [ECOGENESIS — Planetary Intelligence & Carbon Engine](https://btwary.github.io/ecogenesis/)
-> **An integrated, futuristic AI-powered environmental intelligence and carbon accounting platform. Zero-hallucination physics, Tier 1–3 spatial telemetry, and dynamic 2026 government gazette tracking.**
+### 1. Trothix Social — Conversation-First Social Platform
 
-* 🌐 **Live Platform:** [btwary.github.io/ecogenesis](https://btwary.github.io/ecogenesis/)
-* 📦 **Repository:** [github.com/BTwary/ecogenesis](https://github.com/BTwary/ecogenesis)
-* 🔬 **Core Capabilities:**
-  * **Dual-Core AI Architecture:** Built-in GAIA physics engine (IPCC AR6, BEE, CEA v21.0, CEEW clean cooking) + Gemini 1.5 Flash connector.
-  * **Spatial Footprint Disaggregation:** Tier 1–3 Indian city grid emission factors, 14.2 kg LPG cylinder stoichiometry, and single-use polymer lifecycle analysis.
-  * **Dynamic Gazette Sync:** Real-time synchronization of November 2026 decrees from PIB India, CEA, US Federal Register, and EU Press Corner.
-* 🛠️ **Tech Stack:** React TypeScript Vite Tailwind CSS Lucide GitHub Actions
+A social platform concept where discussions evolve from individual **Sparks** into persistent **Chambers** — spaces for conversations that develop over time.
 
----
+- Designed around structured, persistent discussions rather than an endless feed.
+- Includes public-facing product pages and account onboarding interfaces.
+- Deployed on Cloudflare Workers.
 
-### ⚖️ [Trothix — Understand Before You Sign](https://trothix-btwarys-projects.vercel.app/)
-> **A deterministic contract understanding platform. Structured legal intelligence through explainable reasoning — not probabilistic guessing.**
+**Live application:** https://trothix-social.trothix.workers.dev/
 
-* 🌐 **Live Application:** [trothix-btwarys-projects.vercel.app](https://trothix-btwarys-projects.vercel.app/)
-* 🔍 **What it does:** Stop guessing what you're agreeing to. Trothix translates complex legal documents into plain English, highlights potentially risky clauses, explains key terms, and shows what they could mean for you before you sign.
-* 🛡️ **Core Capabilities:**
-  * **Explainable Reasoning:** Grounded clause-by-clause decomposition.
-  * **Risk Radar:** Instant severity scoring for indemnities, liability caps, and auto-renewals.
-  * **Plain-English Translation:** Demystifying legalese into actionable executive takeaways.
-* 🛠️ **Tech Stack:** `Next.js` `TypeScript` `Tailwind CSS` `FastAPI` `Python` `Vercel`
+**Technologies:** TypeScript, Cloudflare Workers, web application development.
 
 ---
 
-### 🌐 [Trothix-Social — Conversations That Become Living Places](https://trothix-social.trothix.workers.dev/)
-> **A conversation-first social platform where discussions evolve from Sparks into Chambers — places where dialogue deepens instead of disappearing into a feed.**
+### 2. ECOGENESIS — Environmental Intelligence Platform
 
-* 🌐 **Live Application:** [trothix-social.trothix.workers.dev](https://trothix-social.trothix.workers.dev/)
-* 💡 **The Vision:** Social media today optimizes for ephemeral outrage and vanishing feeds. Trothix-Social replaces the endless scroll with persistent, structured spaces:
-  * **Sparks:** Every thought begins as a Spark.
-  * **Chambers:** Ideas that resonate grow into living Chambers that deepen over time.
-* ⚡ **Performance & Architecture:** Built for ultra-low latency edge compute on Cloudflare Workers with serverless distributed state.
-* 🛠️ **Tech Stack:** `Cloudflare Workers` `TypeScript` `Edge KV / D1` `Serverless`
+An environmental data and carbon-accounting application that brings together environmental datasets, footprint calculations, and analytical dashboards.
 
----
+- Environmental data integrations and data-quality handling.
+- Carbon-footprint calculations with documented assumptions.
+- Historical climate data analysis and environmental indicators.
+- Clear distinction between measured observations, model estimates, and unavailable integrations.
 
-### ⚡ [MindEd (AA-OS) — Autonomous Analytical Intelligence OS](https://github.com/BTwary/Minded)
-> **Autonomous analytical investigation kernel powered by in-process DuckDB OLAP, SciPy statistical verification, and Bayesian belief networks.**
+**Live platform:** https://btwary.github.io/ecogenesis/
 
-* 🔬 **Core Thesis:** Moving beyond single-shot text-to-SQL into recursive scientific investigation with Expected Information Gain (EIG), Multiverse specification-curve robustness, and zero-hallucination statistical gates.
-* 🛠️ **Tech Stack:** `DuckDB` `Python` `SciPy` `Polars` `FastAPI` `Next.js`
+**Repository:** https://github.com/BTwary/ecogenesis
+
+**Technologies:** Next.js, TypeScript, React, database development, environmental data APIs.
 
 ---
 
-## 🛠️ Skills & Technologies
+### 3. Trothix Legal — Contract Understanding Application
 
-* **Languages:** TypeScript, Python, SQL, JavaScript, Rust/C++ fundamentals
-* **Frameworks & Frontend:** Next.js (React), Tailwind CSS, Vite, HTML5/CSS3
-* **Backend & Systems:** FastAPI, Node.js, DuckDB, Polars, PostgreSQL, SQLite, Cloudflare Workers
-* **AI & Statistics:** Bayesian Belief Networks, Causal Inference (Pearl DAGs, AIPW), Hypothesis Testing, SciPy, NumPy
-* **Infrastructure & Cloud:** Vercel, Cloudflare, Docker, Git, CI/CD
+A web application concept designed to make complex contract language easier to understand.
+
+- Plain-language explanations of contract clauses.
+- Structured identification of potentially important contractual terms.
+- Risk-oriented summaries to support document review.
+
+**Live application:** https://trothix-btwarys-projects.vercel.app/
+
+**Technologies:** Next.js, TypeScript, Tailwind CSS, FastAPI, Python.
 
 ---
 
-## 📬 Connect With Me
+### 4. MindEd AA-OS — Autonomous Analytical Intelligence
 
-* 💼 **Portfolio Web:** [trothix-btwarys-projects.vercel.app](https://trothix-btwarys-projects.vercel.app/)
-* 🌐 **Social Engine:** [trothix-social.trothix.workers.dev](https://trothix-social.trothix.workers.dev/)
-* 🐙 **GitHub:** [github.com/BTwary](https://github.com/BTwary)
+An experimental analytical intelligence system designed to investigate business datasets through structured analytical workflows.
+
+- Dataset exploration and analytical question processing.
+- Statistical analysis and evidence-oriented investigation.
+- DuckDB-based data processing and Python backend.
+- A Next.js analytical interface.
+
+**Repository:** https://github.com/BTwary/Minded
+
+**Project status:** Development project; not yet release-ready.
+
+**Technologies:** Python, FastAPI, DuckDB, SciPy, Polars, Next.js.
+
+---
+
+## 🛠️ Technologies
+
+| Area | Technologies |
+|---|---|
+| Frontend | HTML, CSS, JavaScript, TypeScript |
+| Frameworks | React, Next.js, Vite |
+| UI Development | Tailwind CSS |
+| Backend | Python, FastAPI, Node.js |
+| Databases | SQLite, PostgreSQL, DuckDB |
+| Deployment | Cloudflare Workers, Vercel |
+| Development Tools | Git, GitHub, VS Code |
+
+I use AI-assisted coding as part of my development workflow, alongside testing, debugging, and reviewing the generated implementation.
+
+---
+
+## 💼 What I Build
+
+- Responsive business websites and landing pages.
+- SaaS product websites and interfaces.
+- Interactive dashboards and data visualizations.
+- Custom web applications.
+- Website improvements and redesigns.
+
+I prefer clear project requirements and written communication throughout development.
+
+---
+
+## 📬 Connect
+
+- **GitHub:** https://github.com/BTwary
+- **Portfolio:** https://trothix-btwarys-projects.vercel.app/
+- **Trothix Social:** https://trothix-social.trothix.workers.dev/
+- **Contra:** https://contra.com/bhaskar_tiwary_rbxql4mh

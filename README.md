@@ -1,111 +1,123 @@
+# Bhaskar Tiwary
+### Web Designer & Frontend Developer
+**Framer · React · TypeScript · Tailwind CSS**
 
-# Hi, I'm Bhaskar Tiwary 👋
+I design and build responsive websites and digital products for businesses, startups, B2B companies and education platforms.
 
-### AI-Assisted Full-Stack Developer | Web Applications & Business Interfaces
+My work combines visual design, information architecture and frontend development to turn business requirements into clear, functional digital experiences.
 
-I build web applications, interactive dashboards, and digital products using modern web technologies and AI-assisted development.
+I focus on websites that communicate effectively, present information professionally and work across desktop, tablet and mobile devices.
 
-My work focuses on turning ideas into usable products — from frontend interfaces and backend services to data-driven applications and cloud deployment.
-
-I value practical functionality, clear user experiences, and honest engineering.
-
----
-
-## 🚀 Featured Projects
-
-### 1. Trothix Social — Conversation-First Social Platform
-
-A social platform concept where discussions evolve from individual **Sparks** into persistent **Chambers** — spaces for conversations that develop over time.
-
-- Designed around structured, persistent discussions rather than an endless feed.
-- Includes public-facing product pages and account onboarding interfaces.
-- Deployed on Cloudflare Workers.
-
-**Live application:** https://trothix-social.trothix.workers.dev/
-
-**Technologies:** TypeScript, Cloudflare Workers, web application development.
+**[Explore My Portfolio](YOUR_PORTFOLIO_URL) · [Hire Me on Contra](https://contra.com/bhaskar_tiwary_rbxql4mh)**
 
 ---
 
-### 2. ECOGENESIS — Environmental Intelligence Platform
+## Featured Work
 
-An environmental data and carbon-accounting application that brings together environmental datasets, footprint calculations, and analytical dashboards.
+### 01. IRONCLAD Industrial Supply
+**B2B Industrial Website Design & Development**
 
-- Environmental data integrations and data-quality handling.
-- Carbon-footprint calculations with documented assumptions.
-- Historical climate data analysis and environmental indicators.
-- Clear distinction between measured observations, model estimates, and unavailable integrations.
+An independent website concept for a fictional industrial supplier specializing in marine equipment, towing, lifting and rigging products.
 
-**Live platform:** https://btwary.github.io/ecogenesis/
+- Industrial-focused visual identity and website architecture.
+- Structured product catalogue and category navigation.
+- Search and category filtering.
+- Reusable product detail layouts with technical specifications.
+- Responsive desktop and mobile interfaces.
+- Demonstration quote-request workflow.
 
-**Repository:** https://github.com/BTwary/ecogenesis
+**Technology:** React, TypeScript, Tailwind CSS.
 
-**Technologies:** Next.js, TypeScript, React, database development, environmental data APIs.
+**[Live Demo](YOUR_IRONCLAD_DEMO_URL) · [Source Code](YOUR_IRONCLAD_REPOSITORY_URL)**
+
+*Independent concept project, not a commissioned client engagement.*
+
+### 02. Trothix Social
+**Social Platform & Digital Product**
+
+A conversation-oriented social platform concept where discussions can develop into persistent spaces.
+
+- Conversation-focused product architecture.
+- Public product and onboarding experiences.
+- User-oriented interface design.
+- Cloudflare Workers deployment.
+
+**Technology:** TypeScript, frontend development, Cloudflare Workers.
+
+**[Visit Application](https://trothix-social.trothix.workers.dev/)**
+
+### 03. ECOGENESIS
+**Environmental Intelligence Platform**
+
+An environmental data application bringing together environmental datasets, footprint calculations and analytical interfaces.
+
+- Environmental data presentation.
+- Carbon-footprint calculations.
+- Historical climate information.
+- Analytical dashboards and data-quality handling.
+
+**Technology:** Next.js, React, TypeScript.
+
+**[Visit Platform](https://btwary.github.io/ecogenesis/) · [Source Code](https://github.com/BTwary/ecogenesis)**
+
+### 04. Trothix Legal
+**Contract Understanding Application**
+
+A digital product concept designed to help users navigate complex contractual information.
+
+- Structured contract information.
+- Plain-language explanations.
+- Risk-oriented summaries.
+- Web application interface.
+
+**Technology:** Next.js, TypeScript, Tailwind CSS, FastAPI, Python.
+
+**[Visit Application](https://trothix-btwarys-projects.vercel.app/)**
 
 ---
 
-### 3. Trothix Legal — Contract Understanding Application
+## What I Build
 
-A web application concept designed to make complex contract language easier to understand.
-
-- Plain-language explanations of contract clauses.
-- Structured identification of potentially important contractual terms.
-- Risk-oriented summaries to support document review.
-
-**Live application:** https://trothix-btwarys-projects.vercel.app/
-
-**Technologies:** Next.js, TypeScript, Tailwind CSS, FastAPI, Python.
+- Business and corporate websites.
+- B2B and industrial supplier websites.
+- Responsive landing pages.
+- Product catalogues and product-detail experiences.
+- Education platforms and learning interfaces.
+- SaaS interfaces and dashboards.
+- Website redesigns and frontend improvements.
 
 ---
 
-### 4. MindEd AA-OS — Autonomous Analytical Intelligence
+## Technologies
 
-An experimental analytical intelligence system designed to investigate business datasets through structured analytical workflows.
-
-- Dataset exploration and analytical question processing.
-- Statistical analysis and evidence-oriented investigation.
-- DuckDB-based data processing and Python backend.
-- A Next.js analytical interface.
-
-**Repository:** https://github.com/BTwary/Minded
-
-**Project status:** Development project; not yet release-ready.
-
-**Technologies:** Python, FastAPI, DuckDB, SciPy, Polars, Next.js.
-
----
-
-## 🛠️ Technologies
-
-| Area | Technologies |
+| Category | Technologies |
 |---|---|
+| Web Design | Framer |
 | Frontend | HTML, CSS, JavaScript, TypeScript |
 | Frameworks | React, Next.js, Vite |
-| UI Development | Tailwind CSS |
+| Styling | Tailwind CSS |
 | Backend | Python, FastAPI, Node.js |
 | Databases | SQLite, PostgreSQL, DuckDB |
 | Deployment | Cloudflare Workers, Vercel |
-| Development Tools | Git, GitHub, VS Code |
 
-I use AI-assisted coding as part of my development workflow, alongside testing, debugging, and reviewing the generated implementation.
-
----
-
-## 💼 What I Build
-
-- Responsive business websites and landing pages.
-- SaaS product websites and interfaces.
-- Interactive dashboards and data visualizations.
-- Custom web applications.
-- Website improvements and redesigns.
-
-I prefer clear project requirements and written communication throughout development.
+I use AI-assisted development as part of my workflow, alongside implementation review, testing, debugging and refinement.
 
 ---
 
-## 📬 Connect
+## How I Work
 
-- **GitHub:** https://github.com/BTwary
-- **Portfolio:** https://trothix-btwarys-projects.vercel.app/
-- **Trothix Social:** https://trothix-social.trothix.workers.dev/
-- **Contra:** https://contra.com/bhaskar_tiwary_rbxql4mh
+1. Understand the business and project requirements.
+2. Organize content and define website structure.
+3. Develop the visual direction and user experience.
+4. Implement responsive interfaces.
+5. Test interactions and refine the experience.
+
+---
+
+## Let's Connect
+
+Have a website or digital product in mind?
+
+**[Contact Me on Contra](https://contra.com/bhaskar_tiwary_rbxql4mh)**
+
+**[GitHub](https://github.com/BTwary)**

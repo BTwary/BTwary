@@ -6,7 +6,7 @@ I design and build responsive websites and digital experiences for businesses, s
 
 My work brings together visual design, information architecture, and frontend development. I focus on clear communication, practical user experiences, responsive implementation, and maintainable interfaces.
 
-**[View IRONCLAD Live Demo](https://ironclad-industrial.trothix.workers.dev) · [Connect on Contra](https://contra.com/bhaskar_tiwary_rbxql4mh) · [GitHub](https://github.com/BTwary)**
+**[View IRONCLAD Live Demo](https://ironclad-industrial.trothix.workers.dev) · [View ATELIER NOIR Live Demo](https://atelier-noir.trothix.workers.dev/) · [Connect on Contra](https://contra.com/bhaskar_tiwary_rbxql4mh) · [GitHub](https://github.com/BTwary)**
 
 ---
 
@@ -33,7 +33,26 @@ A live, independent website concept for a fictional Gulf Coast industrial suppli
 
 ---
 
-### 02. Trothix Social
+### 02. ATELIER NOIR
+**Architecture & Interior Design Studio Concept (Two Editions)**
+
+A live, independent portfolio concept for a fictional architecture and interior design studio, presented in two complete design and motion editions from a single Cloudflare Worker.
+
+- **Edition A (Editorial Classic):** Ivory and charcoal palette, Cormorant Garamond typography, asymmetric 12-column project grid, and CSS `IntersectionObserver` reveals.
+- **Edition B (Drafting in Motion):** Limestone and terracotta palette, Bodoni Moda typography, horizontal pinned project showcase, Fig. 02 blueprint-to-room transformation, and GSAP architectural drawing reveals.
+- Reusable detail routes for all six architectural projects and three studio journal articles.
+- Responsive desktop and mobile layouts with accessible mobile navigation.
+- Contact enquiry form with client-side validation and demonstration mailto handling.
+
+**Technology:** HTML, CSS, JavaScript, GSAP, ScrollTrigger, Cloudflare Workers.
+
+**[Visit Live Website](https://atelier-noir.trothix.workers.dev/) · [Edition A](https://atelier-noir.trothix.workers.dev/version-a/) · [Edition B](https://atelier-noir.trothix.workers.dev/version-b/)**
+
+*Independent portfolio project. ATELIER NOIR is fictional and is not a commissioned client engagement. Projects, journal articles, and form interactions are demonstration content.*
+
+---
+
+### 03. Trothix Social
 **Conversation-First Social Platform**
 
 A social platform concept built around conversations that can develop into persistent spaces.
@@ -48,7 +67,7 @@ A social platform concept built around conversations that can develop into persi
 
 ---
 
-### 03. ECOGENESIS
+### 04. ECOGENESIS
 **Environmental Intelligence Platform**
 
 An environmental data application bringing together datasets, footprint calculations, and analytical interfaces.
@@ -64,7 +83,7 @@ An environmental data application bringing together datasets, footprint calculat
 
 ---
 
-### 04. Trothix Legal
+### 05. Trothix Legal
 **Contract Understanding Application**
 
 A web application concept designed to make complex contract information easier to navigate.
@@ -79,7 +98,7 @@ A web application concept designed to make complex contract information easier t
 
 ---
 
-### 05. MindEd AA-OS
+### 06. MindEd AA-OS
 **Experimental Analytical Intelligence System**
 
 An analytical system in development, exploring structured workflows for investigating business datasets.
@@ -112,7 +131,7 @@ An analytical system in development, exploring structured workflows for investig
 | Area | Technologies |
 |---|---|
 | Web Design | Framer |
-| Frontend | HTML, CSS, JavaScript, TypeScript |
+| Frontend | HTML, CSS, JavaScript, TypeScript, GSAP |
 | Frameworks | React, Next.js, Vite |
 | Styling | Tailwind CSS |
 | Backend | Python, FastAPI, Node.js |

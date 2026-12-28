@@ -6,13 +6,46 @@ I design and build responsive websites and digital experiences for businesses, s
 
 My work brings together visual design, information architecture, and frontend development. I focus on clear communication, practical user experiences, responsive implementation, and maintainable interfaces.
 
-**[View IRONCLAD Live Demo](https://ironclad-industrial.trothix.workers.dev) · [View ATELIER NOIR Live Demo](https://atelier-noir.trothix.workers.dev/) · [Connect on Contra](https://contra.com/bhaskar_tiwary_rbxql4mh) · [GitHub](https://github.com/BTwary)**
+**[View Northloop Live Demo](https://careful-reservation-620737.framer.app) · [View INTE'sted Live Demo](https://intested.trothix.workers.dev) · [View IRONCLAD Live Demo](https://ironclad-industrial.trothix.workers.dev) · [View ATELIER NOIR Live Demo](https://atelier-noir.trothix.workers.dev/) · [Connect on Contra](https://contra.com/bhaskar_tiwary_rbxql4mh) · [GitHub](https://github.com/BTwary)**
 
 ---
 
 ## Featured Work
 
-### 01. IRONCLAD Industrial Supply
+### 01. Northloop
+**SaaS Marketing & Product Website (Framer)**
+
+A live, independent SaaS website concept for a client onboarding portal uniting intake forms, file collection, contracts, approvals, and payments.
+
+- Built natively in Framer with reusable components, variants, and gesture interactions.
+- Interactive Monthly/Yearly pricing toggle, animated FAQ accordion, and native product UI interfaces.
+- CMS-backed Blog (with dynamic detail pages) and Changelog timeline.
+- Responsive layouts across desktop, tablet, and mobile breakpoints.
+
+**Technology:** Framer, Framer CMS, Framer Motion.
+
+**[Visit Live Website](https://careful-reservation-620737.framer.app)**
+
+*Independent portfolio project. Northloop is fictional and is not a commissioned client engagement.*
+
+---
+
+### 02. INTE'sted
+**Creative Agency Website & Lightweight CMS**
+
+A live, independent editorial website and custom CMS for a creative branding and digital agency, deployed on Cloudflare Workers and D1.
+
+- Editorial case-study layouts with GSAP/ScrollTrigger choreography.
+- Full-stack Cloudflare Workers API with Hono, Drizzle ORM, and Cloudflare D1.
+- Seeded project catalogue, service breakdowns, and enquiry handling.
+
+**Technology:** React 18, TypeScript, Vite, Tailwind CSS, GSAP, Hono, Drizzle ORM, Cloudflare D1, Cloudflare Workers.
+
+**[Visit Live Website](https://intested.trothix.workers.dev)**
+
+---
+
+### 03. IRONCLAD Industrial Supply
 **B2B Industrial Website Design & Frontend Development**
 
 A live, independent website concept for a fictional Gulf Coast industrial supplier serving marine, towing, lifting, rigging, and industrial procurement audiences.
@@ -33,7 +66,7 @@ A live, independent website concept for a fictional Gulf Coast industrial suppli
 
 ---
 
-### 02. ATELIER NOIR
+### 04. ATELIER NOIR
 **Architecture & Interior Design Studio Concept (Two Editions)**
 
 A live, independent portfolio concept for a fictional architecture and interior design studio, presented in two complete design and motion editions from a single Cloudflare Worker.
@@ -52,7 +85,7 @@ A live, independent portfolio concept for a fictional architecture and interior 
 
 ---
 
-### 03. Trothix Social
+### 05. Trothix Social
 **Conversation-First Social Platform**
 
 A social platform concept built around conversations that can develop into persistent spaces.
@@ -67,7 +100,7 @@ A social platform concept built around conversations that can develop into persi
 
 ---
 
-### 04. ECOGENESIS
+### 06. ECOGENESIS
 **Environmental Intelligence Platform**
 
 An environmental data application bringing together datasets, footprint calculations, and analytical interfaces.
@@ -83,7 +116,7 @@ An environmental data application bringing together datasets, footprint calculat
 
 ---
 
-### 05. Trothix Legal
+### 07. Trothix Legal
 **Contract Understanding Application**
 
 A web application concept designed to make complex contract information easier to navigate.
@@ -119,8 +152,8 @@ A web application concept designed to make complex contract information easier t
 | Frontend | HTML, CSS, JavaScript, TypeScript, GSAP |
 | Frameworks | React, Next.js, Vite |
 | Styling | Tailwind CSS |
-| Backend | Python, FastAPI, Node.js |
-| Databases | SQLite, PostgreSQL, DuckDB |
+| Backend | Python, FastAPI, Node.js, Hono, Drizzle ORM |
+| Databases | SQLite, Cloudflare D1, PostgreSQL, DuckDB |
 | Deployment | Cloudflare Workers, Vercel |
 
 

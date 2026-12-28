@@ -138,7 +138,6 @@ An analytical system in development, exploring structured workflows for investig
 | Databases | SQLite, PostgreSQL, DuckDB |
 | Deployment | Cloudflare Workers, Vercel |
 
-I use AI-assisted development as one part of my workflow, alongside implementation review, testing, debugging, and refinement.
 
 ---
 

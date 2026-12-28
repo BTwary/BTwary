@@ -98,21 +98,6 @@ A web application concept designed to make complex contract information easier t
 
 ---
 
-### 06. MindEd AA-OS
-**Experimental Analytical Intelligence System**
-
-An analytical system in development, exploring structured workflows for investigating business datasets.
-
-- Dataset exploration and analytical question workflows.
-- Statistical analysis and evidence-oriented investigation.
-- DuckDB-based data processing and Python backend.
-- Next.js analytical interface.
-
-**Technology:** Python, FastAPI, DuckDB, SciPy, Polars, Next.js.
-
-*Project status: Development project; not presented as a release-ready product.*
-
----
 
 ## What I Build
 

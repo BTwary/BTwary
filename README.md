@@ -6,7 +6,24 @@ I design and build responsive websites and digital experiences for businesses, s
 
 My work brings together visual design, information architecture, and frontend development. I focus on clear communication, practical user experiences, responsive implementation, and maintainable interfaces.
 
-**[View Northloop Live Demo](https://careful-reservation-620737.framer.app) · [View INTE'sted Live Demo](https://intested.trothix.workers.dev) · [View IRONCLAD Live Demo](https://ironclad-industrial.trothix.workers.dev) · [View ATELIER NOIR Live Demo](https://atelier-noir.trothix.workers.dev/) · [Connect on Contra](https://contra.com/bhaskar_tiwary_rbxql4mh) · [GitHub](https://github.com/BTwary)**
+**[Explore 3D Portfolio House](https://bhaskar-house.pages.dev) · [View Northloop Live Demo](https://careful-reservation-620737.framer.app) · [View INTE'sted Live Demo](https://intested.trothix.workers.dev) · [View IRONCLAD Live Demo](https://ironclad-industrial.trothix.workers.dev) · [View ATELIER NOIR Live Demo](https://atelier-noir.trothix.workers.dev/) · [Connect on Contra](https://contra.com/bhaskar_tiwary_rbxql4mh) · [Dribbble](https://dribbble.com/bhaskar-tiwary) · [Behance](https://www.behance.net/bhaskartiwary) · [GitHub](https://github.com/BTwary)**
+
+---
+
+## Interactive 3D Portfolio
+
+### Portfolio House
+**Interactive 3D Portfolio Experience (Three.js)**
+
+My portfolio as a walkable 3D house—walk through the rooms to explore featured work, pull project books off the library shelf, inspect tools on the kitchen counter, and step onto the terrace.
+
+- Built with Three.js, custom WebGL lighting/materials, procedural room geometry, and Web Audio sound effects.
+- Floor-plan navigation, interactive framed artwork and library books with live project screenshots, and a guided drone companion.
+- Deployed on Cloudflare Pages.
+
+**Technology:** HTML, CSS, JavaScript, Three.js, WebGL, Cloudflare Pages.
+
+**[Walk Inside the House](https://bhaskar-house.pages.dev) · [Source Code](https://github.com/BTwary/bhaskar-house)**
 
 ---
 
@@ -154,7 +171,7 @@ A web application concept designed to make complex contract information easier t
 | Styling | Tailwind CSS |
 | Backend | Python, FastAPI, Node.js, Hono, Drizzle ORM |
 | Databases | SQLite, Cloudflare D1, PostgreSQL, DuckDB |
-| Deployment | Cloudflare Workers, Vercel |
+| Deployment | Cloudflare Pages, Cloudflare Workers, Vercel |
 
 
 ---
@@ -173,4 +190,4 @@ A web application concept designed to make complex contract information easier t
 
 Have a website or digital product in mind?
 
-**[Find me on Contra](https://contra.com/bhaskar_tiwary_rbxql4mh)** · **[Explore my GitHub repositories](https://github.com/BTwary?tab=repositories)**
+**[Find me on Contra](https://contra.com/bhaskar_tiwary_rbxql4mh)** · **[Dribbble](https://dribbble.com/bhaskar-tiwary)** · **[Behance](https://www.behance.net/bhaskartiwary)** · **[Explore my GitHub repositories](https://github.com/BTwary?tab=repositories)**

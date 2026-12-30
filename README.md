@@ -6,7 +6,7 @@ I design and build responsive websites and digital experiences for businesses, s
 
 My work brings together visual design, information architecture, and frontend development. I focus on clear communication, practical user experiences, responsive implementation, and maintainable interfaces.
 
-**[Explore 3D Portfolio House](https://bhaskar-house.pages.dev) · [View Northloop Live Demo](https://careful-reservation-620737.framer.app) · [View INTE'sted Live Demo](https://intested.trothix.workers.dev) · [View IRONCLAD Live Demo](https://ironclad-industrial.trothix.workers.dev) · [View ATELIER NOIR Live Demo](https://atelier-noir.trothix.workers.dev/) · [Connect on Contra](https://contra.com/bhaskar_tiwary_rbxql4mh) · [Dribbble](https://dribbble.com/bhaskar-tiwary) · [Behance](https://www.behance.net/bhaskartiwary) · [GitHub](https://github.com/BTwary)**
+**[Explore 3D Portfolio House](https://bhaskar-house.pages.dev) · [View Northloop Live Demo](https://careful-reservation-620737.framer.app) · [View INTE'sted Live Demo](https://intested.trothix.workers.dev) · [View IRONCLAD Live Demo](https://ironclad-industrial.trothix.workers.dev) · [View ATELIER NOIR Live Demo](https://atelier-noir.trothix.workers.dev/) · [View FORGE 750 Live Demo](https://taptobreak.pages.dev) · [Connect on Contra](https://contra.com/bhaskar_tiwary_rbxql4mh) · [Dribbble](https://dribbble.com/bhaskar-tiwary) · [Behance](https://www.behance.net/bhaskartiwary) · [GitHub](https://github.com/BTwary)**
 
 ---
 
@@ -148,6 +148,23 @@ A web application concept designed to make complex contract information easier t
 
 ---
 
+
+### 08. FORGE 750 — Tap to Break It
+**Interactive Product Website Concept (Canvas 2D & Web Animations)**
+
+A live, independent product website concept for a fictional stainless steel bottle where visitors test six interactive durability attacks before unlocking the product page.
+
+- Persistent, layered Canvas 2D damage (crooked cap, drop dent & tilt, soak waterline stain, freeze cracks, hydraulic crush, and coordinate-mapped scratches) across any attack order.
+- Effort-based damage scoring with three endings (broken, barely survived, survived) that always unlock the product showcase, specs, damage reports, and purchase flow.
+- Deployed on Cloudflare Pages.
+
+**Technology:** HTML, CSS, JavaScript, Canvas 2D, Web Audio API, Cloudflare Pages.
+
+**[Visit Live Website](https://taptobreak.pages.dev) · [Source Code](https://github.com/BTwary/taptobreak)**
+
+*Independent portfolio project. FORGE is fictional and is not a commissioned client engagement.*
+
+---
 
 ## What I Build
 

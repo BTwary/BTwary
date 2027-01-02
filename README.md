@@ -6,7 +6,7 @@ I design and build responsive websites and digital experiences for businesses, s
 
 My work brings together visual design, information architecture, and frontend development. I focus on clear communication, practical user experiences, responsive implementation, and maintainable interfaces.
 
-**[Explore 3D Portfolio House](https://bhaskar-house.pages.dev) · [View Northloop Live Demo](https://careful-reservation-620737.framer.app) · [View INTE'sted Live Demo](https://intested.trothix.workers.dev) · [View IRONCLAD Live Demo](https://ironclad-industrial.trothix.workers.dev) · [View ATELIER NOIR Live Demo](https://atelier-noir.trothix.workers.dev/) · [View FORGE 750 Live Demo](https://taptobreak.pages.dev) · [Connect on Contra](https://contra.com/bhaskar_tiwary_rbxql4mh) · [Dribbble](https://dribbble.com/bhaskar-tiwary) · [Behance](https://www.behance.net/bhaskartiwary) · [GitHub](https://github.com/BTwary)**
+**[Explore 3D Portfolio House](https://bhaskar-house.pages.dev) · [View PAIDLY Live Demo](https://paidly-bgu.pages.dev) · [View Northloop Live Demo](https://careful-reservation-620737.framer.app) · [View INTE'sted Live Demo](https://intested.trothix.workers.dev) · [View IRONCLAD Live Demo](https://ironclad-industrial.trothix.workers.dev) · [View ATELIER NOIR Live Demo](https://atelier-noir.trothix.workers.dev/) · [View FORGE 750 Live Demo](https://taptobreak.pages.dev) · [Connect on Contra](https://contra.com/bhaskar_tiwary_rbxql4mh) · [Dribbble](https://dribbble.com/bhaskar-tiwary) · [Behance](https://www.behance.net/bhaskartiwary) · [GitHub](https://github.com/BTwary)**
 
 ---
 
@@ -163,6 +163,23 @@ A live, independent product website concept for a fictional stainless steel bott
 **[Visit Live Website](https://taptobreak.pages.dev) · [Source Code](https://github.com/BTwary/taptobreak)**
 
 *Independent portfolio project. FORGE is fictional and is not a commissioned client engagement.*
+
+---
+
+### 09. PAIDLY
+**AI Invoice Follow-Up SaaS Website Concept (React & Tailwind CSS)**
+
+A live, independent SaaS website concept for an AI invoice follow-up tool that writes polite or firm reminders, lets you approve before sending, and cancels scheduled follow-ups automatically when payment lands.
+
+- Interactive reminder preview with Polite/Firm tone toggle, email preview modal, first-reminder approval switch, and pause/resume controls.
+- Invoice #1042 lifecycle storytelling across the hero stack, side-by-side scheduled vs. paid cards, and 4-step payment timeline.
+- Deployed on Cloudflare Pages.
+
+**Technology:** React 18, TypeScript, Vite, Tailwind CSS, Framer Motion, Cloudflare Pages.
+
+**[Visit Live Website](https://paidly-bgu.pages.dev) · [Source Code](https://github.com/BTwary/paidly)**
+
+*Independent portfolio project. PAIDLY is fictional and is not a commissioned client engagement.*
 
 ---
 
